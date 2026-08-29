@@ -1,4 +1,15 @@
-## Hi there 👋
+# Hey there - I'm Ben
+
+### Languages
+- C
+- C++
+- C#
+- Java
+- GDScript
+
+### Links
+- [LinkedIn](https://www.linkedin.com/in/benjamin-keckley/)
+- [itch.io](https://retronuva10.itch.io/)
 
 <!--
 **RetroNuva10/RetroNuva10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
